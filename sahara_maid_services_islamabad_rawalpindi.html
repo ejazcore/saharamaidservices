@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahara Maid Services — Verified Home Staff in Islamabad &amp; Rawalpindi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --navy: #0F2942;
+      --navy-deep: #091827;
+      --crimson: #B91C1C;
+      --gold: #C59B27;
+      --gold-soft: #F8F2DF;
+      --ivory: #FAF9F6;
+      --wa: #16A34A;
+      --wa-dark: #15803D;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --white: #FFFFFF;
+      --radius: 18px;
+      --shadow: 0 12px 30px -12px rgba(15, 41, 66, 0.14);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--ivory);
+      color: var(--text);
+      line-height: 1.55;
+      overflow-x: hidden;
+      padding-bottom: 74px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    }
+    a { text-decoration: none; color: inherit; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Borderless Top Contact Strip */
+    .top-strip {
+      background: var(--navy-deep);
+      color: #E2E8F0;
+      font-size: 12px;
+      padding: 8px 0;
+    }
+    @media (max-width: 768px) {
+      .top-strip { display: none; }
+    }
+    .top-strip-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .top-numbers {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-weight: 600;
+    }
+    .top-numbers a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #FFFFFF;
+      transition: opacity 0.2s ease, color 0.2s ease;
+    }
+    .top-numbers a:hover { color: var(--gold); }
+    .top-numbers i { color: var(--gold); font-size: 11px; }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 249, 246, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+    }
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-align: left; }
+    .brand-icon {
+      width: 40px; height: 40px;
+      border-radius: 12px;
+      background: var(--white);
+      border: 1px solid rgba(197, 155, 39, 0.55);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800; font-size: 18px;
+      color: var(--crimson); line-height: 1; display: block;
+    }
+    .brand-sub {
+      font-size: 10px; font-weight: 700;
+      letter-spacing: 0.14em; color: var(--navy);
+      display: block; margin-top: 3px;
+    }
+
+    .nav-links { display: none; align-items: center; gap: 20px; }
+    @media (min-width: 1024px) { .nav-links { display: flex; } }
+    .nav-item {
+      font-size: 13.5px; font-weight: 500;
+      color: #475569; padding: 6px 0; position: relative;
+      transition: color 0.2s ease;
+    }
+    .nav-item:hover, .nav-item.is-active { color: var(--navy); font-weight: 700; }
+    .nav-item.is-active::after {
+      content: ''; position: absolute;
+      left: 0; right: 0; bottom: -2px;
+      height: 2px; background: var(--gold);
+    }
+
+    .header-actions { display: none; align-items: center; gap: 8px; }
+    @media (min-width: 640px) { .header-actions { display: flex; } }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      gap: 8px; border-radius: 12px; font-weight: 600;
+      font-size: 13px; padding: 10px 16px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px -10px rgba(15, 41, 66, 0.35);
+      filter: brightness(1.04);
+    }
+    .btn:active { transform: translateY(0) scale(0.98); }
+    .btn-wa { background: var(--wa); color: var(--white); }
+    .btn-navy { background: var(--navy); color: var(--white); }
+    .btn-gold { background: var(--gold); color: var(--navy); }
+    .btn-outline { background: var(--white); color: var(--navy); border: 1px solid #CBD5E1; }
+    .btn-lg { padding: 14px 22px; font-size: 14.5px; border-radius: 14px; }
+    .btn-sm { padding: 9px 12px; font-size: 12px; border-radius: 10px; }
+
+    .menu-toggle {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: var(--white); border: 1px solid var(--border);
+      color: var(--navy); font-size: 16px;
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    @media (min-width: 1024px) { .menu-toggle { display: none; } }
+
+    .mobile-drawer {
+      display: none; background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 12px 16px 16px; box-shadow: var(--shadow);
+    }
+    .mobile-drawer.is-open { display: block; }
+    .mobile-drawer button {
+      display: block; width: 100%; text-align: left;
+      padding: 11px 12px; border-radius: 10px;
+      font-size: 14px; font-weight: 600; color: var(--navy);
+    }
+    .mobile-drawer button:hover { background: var(--ivory); }
+
+    .page-section { display: none; animation: fadeIn 0.25s ease; }
+    .page-section.is-visible { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Full-Screen Swipeable Hero */
+    .hero-full {
+      position: relative; width: 100%;
+      min-height: 78vh; max-height: 860px;
+      display: flex; align-items: center;
+      overflow: hidden; background: var(--navy-deep);
+      touch-action: pan-y; user-select: none;
+    }
+    .hero-track {
+      position: absolute; inset: 0;
+      display: flex; width: 100%; height: 100%;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hero-slide { position: relative; min-width: 100%; height: 100%; overflow: hidden; }
+    .hero-slide img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: 72% 24%;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(9, 24, 39, 0.78) 0%, rgba(9, 24, 39, 0.44) 48%, rgba(9, 24, 39, 0.08) 100%);
+      z-index: 2; pointer-events: none;
+    }
+    .hero-content { position: relative; z-index: 3; width: 100%; padding: 48px 0; color: var(--white); }
+    .hero-inner { max-width: 620px; }
+    .hero-text-swap { transition: opacity 0.35s ease, transform 0.35s ease; }
+    .hero-text-swap.is-fading { opacity: 0; transform: translateY(6px); }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(197, 155, 39, 0.22);
+      border: 1px solid rgba(197, 155, 39, 0.65);
+      color: #FDE68A; font-size: 11.5px; font-weight: 600; margin-bottom: 16px;
+    }
+    .hero-title { font-size: clamp(28px, 5vw, 48px); font-weight: 800; line-height: 1.12; margin-bottom: 14px; color: var(--white); }
+    .hero-title span { color: #FCD34D; }
+    .hero-desc { font-size: clamp(14px, 2vw, 16px); color: #E2E8F0; margin-bottom: 24px; max-width: 540px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 22px; }
+    .hero-ctas .btn-wa { padding: 14px 26px; font-size: 15px; }
+    .hero-ctas .btn-wa i { font-size: 19px; }
+
+    .hero-controls { display: flex; align-items: center; gap: 10px; }
+    .hero-dot { width: 10px; height: 10px; border-radius: 999px; background: rgba(255,255,255,0.45); transition: all 0.3s ease; }
+    .hero-dot.is-active { width: 28px; background: var(--gold); }
+    .hero-swipe-hint { font-size: 11.5px; color: #CBD5E1; margin-left: 8px; }
+
+    /* Dedicated Page Hero with Dynamic Photo (City / Area / Service) */
+    .detail-hero {
+      position: relative;
+      min-height: 360px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--navy-deep);
+      border-bottom: 4px solid var(--gold);
+    }
+    @media (min-width: 768px) { .detail-hero { min-height: 410px; } }
+    .detail-hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 30%;
+      z-index: 1;
+    }
+    .detail-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(9, 24, 39, 0.88) 0%, rgba(9, 24, 39, 0.62) 55%, rgba(9, 24, 39, 0.28) 100%);
+      z-index: 2;
+    }
+    .detail-hero-inner {
+      position: relative;
+      z-index: 3;
+      color: var(--white);
+      padding: 44px 0;
+      max-width: 680px;
+    }
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #CBD5E1;
+      margin-bottom: 14px;
+    }
+    .breadcrumb button { color: #FDE68A; font-size: 12.5px; font-weight: 600; }
+    .breadcrumb button:hover { text-decoration: underline; }
+    .detail-hero h1 {
+      font-size: clamp(26px, 4.4vw, 42px);
+      font-weight: 800;
+      line-height: 1.14;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+    .detail-hero h1 span { color: #FCD34D; }
+    .detail-hero p {
+      font-size: clamp(14px, 1.8vw, 15.5px);
+      color: #E2E8F0;
+      margin-bottom: 22px;
+    }
+    .detail-hero-ctas { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (min-width: 960px) {
+      .detail-layout { grid-template-columns: 1.65fr 1fr; }
+    }
+    .sticky-booking-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid rgba(197, 155, 39, 0.45);
+      box-shadow: var(--shadow);
+      padding: 24px;
+    }
+    @media (min-width: 960px) {
+      .sticky-booking-card { position: sticky; top: 88px; }
+    }
+    .sticky-booking-card h3 { font-size: 18px; color: var(--navy); margin-bottom: 6px; }
+    .sticky-booking-card p { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
+    .booking-phone-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .booking-phone-row a { display: inline-flex; align-items: center; gap: 8px; }
+    .booking-phone-row i { color: var(--gold); }
+
+    .svc-duties {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    @media (min-width: 560px) { .svc-duties { grid-template-columns: repeat(2, 1fr); } }
+    .svc-duties li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 13.5px;
+      color: var(--text);
+      background: var(--ivory);
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      border-radius: 12px;
+    }
+    .svc-duties i { color: var(--wa); margin-top: 3px; font-size: 13px; }
+    .svc-shifts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .svc-shift-pill {
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--navy);
+      border: 1px solid rgba(197, 155, 39, 0.4);
+    }
+    .info-block { margin-bottom: 20px; }
+    .info-block h3 { font-size: 18px; color: var(--navy); margin-bottom: 8px; }
+    .info-block p { font-size: 14px; color: var(--muted); }
+
+    .trust-strip { background: var(--navy); color: var(--white); padding: 22px 0; border-bottom: 3px solid var(--gold); }
+    .trust-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 640px) { .trust-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .trust-grid { grid-template-columns: repeat(4, 1fr); } }
+    .trust-item {
+      display: flex; align-items: flex-start; gap: 12px;
+      padding: 12px 14px; border-radius: 14px;
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+    }
+    .trust-item i { color: var(--gold); font-size: 16px; margin-top: 2px; }
+    .trust-item h3 { font-size: 13.5px; font-weight: 700; color: var(--white); }
+    .trust-item p { font-size: 12px; color: #CBD5E1; margin-top: 2px; }
+
+    .section { padding: 48px 0; }
+    .section-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+    .eyebrow { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--crimson); display: block; margin-bottom: 4px; }
+    .section-title { font-size: clamp(22px, 3.2vw, 30px); font-weight: 800; color: var(--navy); }
+    .section-tagline { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    @media (min-width: 700px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    @media (min-width: 768px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
+
+    .card {
+      background: var(--white); border-radius: var(--radius);
+      border: 1px solid var(--border); box-shadow: var(--shadow);
+      overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card.is-clickable {
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .card.is-clickable:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 34px -14px rgba(15, 41, 66, 0.2);
+      border-color: rgba(197, 155, 39, 0.55);
+    }
+    .card-img { aspect-ratio: 4 / 3; background: #E2E8F0; overflow: hidden; }
+    .card-img img {
+      width: 100%; height: 100%;
+      object-fit: cover; object-position: center 22%;
+      transition: transform 0.35s ease;
+    }
+    .card:hover .card-img img { transform: scale(1.06); }
+    .card-body { padding: 18px 20px 14px; }
+    .card-body h3 { font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .card-body p { font-size: 13.5px; color: var(--muted); }
+    .card-detail-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--navy);
+      transition: color 0.2s ease, gap 0.2s ease;
+    }
+    .card.is-clickable:hover .card-detail-link { color: var(--crimson); gap: 9px; }
+    .card-foot { padding: 0 20px 20px; display: flex; align-items: center; gap: 10px; }
+    .card-foot .btn-wa { flex: 1.8; padding: 11px 14px; font-size: 13.5px; }
+    .card-foot .btn-wa i { font-size: 16px; }
+    .card-foot .btn-outline, .card-foot .btn-navy { flex: 1; padding: 11px 10px; font-size: 12px; }
+
+    .page-banner { background: var(--navy); color: var(--white); padding: 40px 0; border-bottom: 4px solid var(--gold); }
+    .page-banner h1 { font-size: clamp(24px, 4vw, 36px); font-weight: 800; margin: 6px 0 8px; }
+    .page-banner p { font-size: 14px; color: #CBD5E1; max-width: 680px; }
+
+    .area-card { background: var(--white); border-radius: var(--radius); border: 1px solid var(--border); padding: 22px; box-shadow: var(--shadow); }
+    .area-card h3 { font-size: 17px; color: var(--navy); margin-bottom: 12px; }
+    .area-city-card .card-img { position: relative; aspect-ratio: 16 / 9; }
+    .area-city-card .card-img img { object-position: center; }
+    .area-city-badge {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(15, 41, 66, 0.88);
+      border: 1px solid rgba(197, 155, 39, 0.65);
+      color: var(--white);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .area-city-badge i { color: var(--gold); font-size: 11px; }
+
+    .placement-strip {
+      margin-top: 26px;
+      background: var(--navy);
+      color: var(--white);
+      border-radius: var(--radius);
+      border-bottom: 3px solid var(--gold);
+      padding: 24px 22px;
+      box-shadow: var(--shadow);
+    }
+    .placement-strip-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .placement-strip-head h3 { font-size: 18px; color: var(--white); }
+    .placement-strip-head span { font-size: 12px; font-weight: 600; color: #FDE68A; }
+    .placement-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 640px) { .placement-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .placement-grid { grid-template-columns: repeat(4, 1fr); } }
+    .placement-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .placement-item i { color: var(--gold); font-size: 15px; margin-top: 2px; }
+    .placement-item h4 { font-size: 13px; font-weight: 700; color: var(--white); margin-bottom: 2px; }
+    .placement-item p { font-size: 12px; color: #CBD5E1; line-height: 1.4; }
+
+    .pill-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      font-size: 12.5px; font-weight: 600; padding: 7px 13px; border-radius: 999px;
+      background: var(--gold-soft); color: var(--navy);
+      border: 1px solid rgba(197, 155, 39, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
+    }
+    .pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px -10px rgba(15, 41, 66, 0.3);
+      background: #F1E5BE;
+    }
+    .pill.is-active {
+      background: var(--navy);
+      color: var(--white);
+      border-color: var(--gold);
+    }
+
+    .form-card { background: var(--white); border-radius: var(--radius); border: 1px solid var(--border); box-shadow: var(--shadow); padding: 24px; max-width: 720px; margin: 0 auto; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-size: 12.5px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 12px 14px; border-radius: 12px;
+      border: 1px solid #CBD5E1; background: var(--ivory); font-size: 14px; color: var(--text); font-family: inherit;
+    }
+
+    details.faq-item { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; margin-bottom: 10px; }
+    details.faq-item summary { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 14.5px; color: var(--navy); cursor: pointer; }
+    details.faq-item p { font-size: 13.5px; color: var(--muted); margin-top: 10px; padding-top: 10px; border-top: 1px solid #F1F5F9; }
+
+    .map-frame { width: 100%; height: 280px; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: #F1F5F9; }
+    .map-frame iframe { width: 100%; height: 100%; border: 0; }
+
+    .site-footer { background: var(--navy); color: #CBD5E1; border-top: 4px solid var(--gold); padding: 48px 0 24px; margin-top: 24px; }
+    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 28px; }
+    @media (min-width: 640px) { .footer-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .footer-grid { grid-template-columns: 1.45fr 0.95fr 1.1fr 1.25fr; } }
+    .footer-title { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; color: var(--white); font-size: 13.5px; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.08em; }
+    .footer-tagline { font-size: 12px; font-weight: 600; color: #FDE68A; letter-spacing: 0.03em; margin-bottom: 8px; }
+    .footer-links { display: flex; flex-direction: column; gap: 9px; font-size: 13px; }
+    .footer-links button, .footer-links a { text-align: left; color: #CBD5E1; font-size: 13px; transition: color 0.2s ease; display: inline-flex; align-items: center; gap: 8px; }
+    .footer-links button:hover, .footer-links a:hover { color: var(--gold); }
+    .footer-contact-line { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; color: #E2E8F0; margin-bottom: 10px; }
+    .footer-contact-line i { color: var(--gold); margin-top: 3px; width: 14px; text-align: center; }
+    .footer-contact-line a:hover { color: var(--gold); }
+    .footer-brand-ctas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .social-row { display: flex; align-items: center; gap: 10px; margin-top: 16px; }
+    .social-icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.14);
+      color: var(--white);
+      font-size: 15px;
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .social-icon-btn:hover {
+      transform: translateY(-2px);
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--navy);
+    }
+    .footer-bottom { margin-top: 32px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.12); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 12px; color: #94A3B8; }
+
+    .floating-actions { position: fixed; right: 18px; bottom: 22px; z-index: 50; display: none; flex-direction: column; gap: 10px; }
+    @media (min-width: 768px) { .floating-actions { display: flex; } }
+    .fab { width: 54px; height: 54px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); box-shadow: 0 10px 24px rgba(0,0,0,0.22); font-size: 24px; transition: transform 0.2s ease, filter 0.2s ease; }
+    .fab:hover { transform: translateY(-2px); filter: brightness(1.05); }
+    .fab-wa { background: var(--wa); }
+    .fab-call { background: var(--navy); font-size: 19px; width: 48px; height: 48px; margin-left: auto; }
+
+    .mobile-split-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+      display: flex; background: var(--white); border-top: 1px solid var(--border);
+      padding: 8px 10px; gap: 8px; box-shadow: 0 -6px 20px rgba(0,0,0,0.08);
+    }
+    @media (min-width: 768px) { .mobile-split-bar { display: none; } }
+    .mobile-split-bar .btn-wa { flex: 1.7; font-size: 15px; padding: 12px; }
+    .mobile-split-bar .btn-wa i { font-size: 20px; }
+    .mobile-split-bar .btn-navy { flex: 1; font-size: 13.5px; padding: 12px; }
+
+    .toast {
+      position: fixed; left: 50%; bottom: 86px; transform: translateX(-50%) translateY(12px);
+      z-index: 80; background: var(--navy-deep); color: var(--white);
+      padding: 10px 16px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      opacity: 0; pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease;
+      box-shadow: 0 12px 26px rgba(0,0,0,0.25);
+    }
+    .toast.is-show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    @media (min-width: 768px) { .toast { bottom: 24px; } }
+  </style>
+</head>
+<body>
+
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span>Trusted Homes, Verified Hands — Serving Islamabad &amp; Rawalpindi</span>
+      <div class="top-numbers">
+        <a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')"><i class="fa-solid fa-phone"></i>0333-5041829</a>
+        <a href="tel:+923315000536" onclick="handlePhoneClick(event, '+923315000536')"><i class="fa-solid fa-phone"></i>0331-5000536</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <!-- TODO: Replace SVG with final client logo -->
+      <button type="button" class="brand" onclick="navigateTo('home')">
+        <div class="brand-icon">
+          <svg viewBox="0 0 64 64" width="26" height="26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="32" cy="32" r="28" stroke="#C59B27" stroke-width="2.5" />
+            <path d="M16 30C22 21 27 18 32 18C37 18 42 21 48 30" stroke="#B91C1C" stroke-width="3.4" stroke-linecap="round" />
+            <circle cx="32" cy="38" r="6" fill="#0F2942" />
+          </svg>
+        </div>
+        <div>
+          <span class="brand-title">SAHARA</span>
+          <span class="brand-sub">MAID SERVICES</span>
+        </div>
+      </button>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <button type="button" id="nav-home" class="nav-item is-active" onclick="navigateTo('home')">Home</button>
+        <button type="button" id="nav-services" class="nav-item" onclick="navigateTo('services')">Services</button>
+        <button type="button" id="nav-areas" class="nav-item" onclick="navigateTo('areas')">Areas We Serve</button>
+        <button type="button" id="nav-about" class="nav-item" onclick="navigateTo('about')">About &amp; Verification</button>
+        <button type="button" id="nav-apply" class="nav-item" onclick="navigateTo('apply')">Apply as Staff</button>
+        <button type="button" id="nav-faqs" class="nav-item" onclick="navigateTo('faqs')">FAQs</button>
+        <button type="button" id="nav-contact" class="nav-item" onclick="navigateTo('contact')">Contact</button>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')" class="btn btn-outline btn-sm"><i class="fa-solid fa-phone" style="color:var(--crimson)"></i>Call</a>
+        <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20need%20verified%20home%20staff." target="_blank" rel="noopener" class="btn btn-wa"><i class="fa-brands fa-whatsapp" style="font-size:17px"></i>WhatsApp</a>
+      </div>
+
+      <button type="button" class="menu-toggle" onclick="toggleMobileMenu()" aria-label="Menu">
+        <i id="menu-icon" class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <button type="button" onclick="navigateTo('home'); toggleMobileMenu(false)">Home</button>
+      <button type="button" onclick="navigateTo('services'); toggleMobileMenu(false)">Services</button>
+      <button type="button" onclick="navigateTo('areas'); toggleMobileMenu(false)">Areas We Serve</button>
+      <button type="button" onclick="navigateTo('about'); toggleMobileMenu(false)">About &amp; Verification</button>
+      <button type="button" onclick="navigateTo('apply'); toggleMobileMenu(false)">Apply as Staff</button>
+      <button type="button" onclick="navigateTo('faqs'); toggleMobileMenu(false)">FAQs</button>
+      <button type="button" onclick="navigateTo('contact'); toggleMobileMenu(false)">Contact</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME PAGE -->
+    <section id="page-home" class="page-section is-visible">
+      <div id="hero-slider" class="hero-full">
+        <div id="hero-track" class="hero-track">
+          <div class="hero-slide"><img src="images/hero-maid.webp" alt="Housemaids in Islamabad and Rawalpindi" loading="eager" /></div>
+          <div class="hero-slide"><img src="images/hero-cook.webp" alt="Home Cooks and Chefs" loading="lazy" /></div>
+          <div class="hero-slide"><img src="images/hero-nanny.webp" alt="Nannies and Babysitters" loading="lazy" /></div>
+          <div class="hero-slide"><img src="images/hero-driver.webp" alt="Drivers and Household Helpers" loading="lazy" /></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="container">
+            <div class="hero-inner">
+              <div id="hero-text-wrap" class="hero-text-swap">
+                <div class="hero-badge"><i class="fa-solid fa-shield-halved"></i><span id="hero-eyebrow">100% CNIC &amp; Police Verified • Twin Cities</span></div>
+                <h1 id="hero-heading" class="hero-title">Dependable <span>Housemaids</span> &amp; Home Care for Families</h1>
+                <p id="hero-desc" class="hero-desc">Thoughtfully screened domestic staff for daily housekeeping, cooking, child care, elderly support, and driving across Islamabad and Rawalpindi.</p>
+              </div>
+              <div class="hero-ctas">
+                <a id="hero-wa" href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20need%20a%20Housemaid." target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+                  <i class="fa-brands fa-whatsapp"></i><span>WhatsApp Now</span>
+                </a>
+                <a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')" class="btn btn-gold btn-lg"><i class="fa-solid fa-phone"></i><span>Call Now</span></a>
+              </div>
+              <div class="hero-controls">
+                <button type="button" class="hero-dot is-active" onclick="goToSlide(0)" aria-label="Slide 1"></button>
+                <button type="button" class="hero-dot" onclick="goToSlide(1)" aria-label="Slide 2"></button>
+                <button type="button" class="hero-dot" onclick="goToSlide(2)" aria-label="Slide 3"></button>
+                <button type="button" class="hero-dot" onclick="goToSlide(3)" aria-label="Slide 4"></button>
+                <span class="hero-swipe-hint">Swipe left or right</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trust-strip">
+        <div class="container trust-grid">
+          <div class="trust-item"><i class="fa-solid fa-id-card"></i><div><h3>CNIC &amp; Police Verification</h3><p>Identity, Clearance &amp; Guarantor Checks</p></div></div>
+          <div class="trust-item"><i class="fa-solid fa-arrows-rotate"></i><div><h3>Free Replacement Guarantee</h3><p>Supportive Replacement Under Placement Terms</p></div></div>
+          <div class="trust-item"><i class="fa-solid fa-map-location-dot"></i><div><h3>Islamabad &amp; Rawalpindi</h3><p>Sectors, Bahria Town, DHA &amp; Wah Cantt</p></div></div>
+          <div class="trust-item"><i class="fa-solid fa-clipboard-check"></i><div><h3>Quote-Based Placement</h3><p>Tailored to Shift Hours &amp; Household Scope</p></div></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Core Service Categories</span>
+              <h2 class="section-title">Five Household Staffing Solutions</h2>
+              <p class="section-tagline">Screened. Verified. Placed with Care.</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" onclick="navigateTo('services')">View All Services</button>
+          </div>
+          <div class="grid-3">
+            <article class="card is-clickable" onclick="openServicePage('maid')">
+              <div class="card-img"><img src="images/card-maid.webp" alt="Housemaids" loading="lazy" /></div>
+              <div class="card-body">
+                <h3>Housemaids &amp; Housekeeping</h3>
+                <p>Daily Room Upkeep, Sweeping, Mopping, Dishwashing, Laundry, and Neat Household Maintenance.</p>
+                <span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+              <div class="card-foot">
+                <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20would%20like%20a%20Housemaid." target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+                <a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a>
+              </div>
+            </article>
+            <article class="card is-clickable" onclick="openServicePage('cook')">
+              <div class="card-img"><img src="images/card-cook.webp" alt="Cooks and Chefs" loading="lazy" /></div>
+              <div class="card-body">
+                <h3>Cooks &amp; Chefs</h3>
+                <p>Clean, Reliable Cooks for Everyday Family Meals, Traditional Dishes, and Hygienic Kitchen Care.</p>
+                <span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+              <div class="card-foot">
+                <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20would%20like%20a%20Cook%20or%20Chef." target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+                <a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a>
+              </div>
+            </article>
+            <article class="card is-clickable" onclick="openServicePage('nanny')">
+              <div class="card-img"><img src="images/card-nanny.webp" alt="Nannies and Babysitters" loading="lazy" /></div>
+              <div class="card-body">
+                <h3>Nannies &amp; Babysitters</h3>
+                <p>Screened Nannies and Babysitters Supporting Feeding Routines, Hygiene, Playtime, and Safe Supervision.</p>
+                <span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+              <div class="card-foot">
+                <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20would%20like%20a%20Nanny%20or%20Babysitter." target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+                <a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a>
+              </div>
+            </article>
+            <article class="card is-clickable" onclick="openServicePage('elderly')">
+              <div class="card-img"><img src="images/card-elderly.webp" alt="Elderly Care" loading="lazy" /></div>
+              <div class="card-body">
+                <h3>Elderly &amp; Patient Care</h3>
+                <p>Respectful Daily Home Assistance for Seniors—Mobility Support, Comfort, and Routine Companionship.</p>
+                <span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+              <div class="card-foot">
+                <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20would%20like%20Elderly%20or%20Patient%20Care%20staff." target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+                <a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a>
+              </div>
+            </article>
+            <article class="card is-clickable" onclick="openServicePage('driver')">
+              <div class="card-img"><img src="images/card-driver.webp" alt="Drivers and Helpers" loading="lazy" /></div>
+              <div class="card-body">
+                <h3>Drivers &amp; Helpers</h3>
+                <p>Licensed Drivers for Islamabad &amp; Rawalpindi Routes Along With Dependable Household Helpers.</p>
+                <span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+              <div class="card-foot">
+                <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20would%20like%20a%20Driver%20or%20Helper." target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+                <a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a>
+              </div>
+            </article>
+            <div class="card" style="background:var(--navy); color:var(--white); border-color:rgba(197,155,39,0.5);">
+              <div class="card-body">
+                <span class="eyebrow" style="color:var(--gold);">Custom Household Quote</span>
+                <h3 style="color:var(--white);">Need a Tailored Shift or Multiple Staff?</h3>
+                <p style="color:#CBD5E1;">Speak directly with our team for Islamabad and Rawalpindi placements backed by our Free Replacement Guarantee.</p>
+              </div>
+              <div class="card-foot">
+                <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20need%20a%20custom%20quote." target="_blank" rel="noopener" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+                <a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')" class="btn btn-gold"><i class="fa-solid fa-phone"></i>Call Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES DIRECTORY PAGE -->
+    <section id="page-services" class="page-section">
+      <div class="page-banner"><div class="container"><span class="eyebrow" style="color:var(--gold);">Services Directory</span><h1>Verified Home &amp; Family Staff</h1><p>Screened. Verified. Placed with Care. Click any service to open its full dedicated page with duties, shift options, and booking details.</p></div></div>
+      <div class="section container grid-2">
+        <div class="card is-clickable" onclick="openServicePage('maid')"><div class="card-img"><img src="images/card-maid.webp" alt="Housemaids" loading="lazy" /></div><div class="card-body"><h3>1. Housemaids &amp; Housekeeping</h3><p>Part-Time, Full-Time &amp; 24/7 Live-In Staff for Cleaning, Laundry, Dishwashing, and Daily Upkeep.</p><span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span></div><div class="card-foot"><a href="https://wa.me/923335041829?text=Quote%20for%20Housemaid" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a><a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a></div></div>
+        <div class="card is-clickable" onclick="openServicePage('cook')"><div class="card-img"><img src="images/card-cook.webp" alt="Cooks" loading="lazy" /></div><div class="card-body"><h3>2. Cooks &amp; Chefs</h3><p>Experienced Home Cooks for Hygienic Daily Family Meals and Traditional Recipes.</p><span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span></div><div class="card-foot"><a href="https://wa.me/923335041829?text=Quote%20for%20Cook" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a><a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a></div></div>
+        <div class="card is-clickable" onclick="openServicePage('nanny')"><div class="card-img"><img src="images/card-nanny.webp" alt="Nannies" loading="lazy" /></div><div class="card-body"><h3>3. Nannies &amp; Babysitters</h3><p>Attentive Child Care Staff Supporting Feeding, Hygiene, Playtime, and Supervision.</p><span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span></div><div class="card-foot"><a href="https://wa.me/923335041829?text=Quote%20for%20Nanny" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a><a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a></div></div>
+        <div class="card is-clickable" onclick="openServicePage('elderly')"><div class="card-img"><img src="images/card-elderly.webp" alt="Elderly Care" loading="lazy" /></div><div class="card-body"><h3>4. Elderly &amp; Patient Care</h3><p>Non-Clinical Home Care Attendants Assisting Seniors With Daily Comfort and Routine Support.</p><span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span></div><div class="card-foot"><a href="https://wa.me/923335041829?text=Quote%20for%20Elderly%20Care" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a><a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a></div></div>
+        <div class="card is-clickable" onclick="openServicePage('driver')"><div class="card-img"><img src="images/card-driver.webp" alt="Drivers" loading="lazy" /></div><div class="card-body"><h3>5. Drivers &amp; Helpers</h3><p>Licensed Family Drivers and Dependable Domestic Helpers for Twin Cities Routes.</p><span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span></div><div class="card-foot"><a href="https://wa.me/923335041829?text=Quote%20for%20Driver" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a><a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a></div></div>
+      </div>
+    </section>
+
+    <!-- DEDICATED FULL SERVICE DETAIL PAGE -->
+    <section id="page-service-detail" class="page-section">
+      <div class="detail-hero">
+        <img id="svc-hero-img" class="detail-hero-bg" src="images/card-maid.webp" alt="" />
+        <div class="detail-hero-overlay"></div>
+        <div class="container">
+          <div class="detail-hero-inner">
+            <div class="breadcrumb">
+              <button type="button" onclick="navigateTo('home')">Home</button>
+              <span>/</span>
+              <button type="button" onclick="navigateTo('services')">Services</button>
+              <span>/</span>
+              <span id="svc-crumb">Service</span>
+            </div>
+            <div class="hero-badge"><i class="fa-solid fa-shield-halved"></i><span id="svc-hero-eyebrow">Verified Home Staff</span></div>
+            <h1 id="svc-hero-title">Housemaids &amp; Housekeeping</h1>
+            <p id="svc-hero-overview"></p>
+            <div class="detail-hero-ctas">
+              <a id="svc-hero-wa" href="https://wa.me/923335041829" target="_blank" rel="noopener" class="btn btn-wa btn-lg"><i class="fa-brands fa-whatsapp"></i>Book via WhatsApp</a>
+              <a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')" class="btn btn-gold btn-lg"><i class="fa-solid fa-phone"></i>Call Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section container">
+        <div class="detail-layout">
+          <div>
+            <div class="area-card info-block">
+              <h3>What Is Included</h3>
+              <p id="svc-detail-included"></p>
+              <ul id="svc-detail-duties" class="svc-duties"></ul>
+            </div>
+
+            <div class="area-card info-block">
+              <h3>Available Shifts</h3>
+              <p>Flexible schedules matched to your household routine across Islamabad and Rawalpindi.</p>
+              <div id="svc-detail-shifts" class="svc-shifts"></div>
+            </div>
+
+            <div class="area-card info-block">
+              <h3>Verification &amp; Replacement Support</h3>
+              <p>Every shortlisted candidate goes through CNIC verification, police clearance, and guarantor checks before placement. If a placed staff member is not a suitable match within your agreement period, we arrange a replacement under our Free Replacement Guarantee.</p>
+            </div>
+          </div>
+
+          <aside class="sticky-booking-card">
+            <span class="eyebrow">Direct Booking</span>
+            <h3 id="svc-aside-title">Request Verified Staff</h3>
+            <p>Message us on WhatsApp or call for a tailored quote and shortlisted candidate profiles.</p>
+            <div class="booking-phone-row">
+              <a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')"><i class="fa-solid fa-phone"></i>0333-5041829</a>
+              <button type="button" class="btn btn-outline btn-sm" onclick="copyPhone('+923335041829')">Copy</button>
+            </div>
+            <div class="booking-phone-row">
+              <a href="tel:+923315000536" onclick="handlePhoneClick(event, '+923315000536')"><i class="fa-solid fa-phone"></i>0331-5000536</a>
+              <button type="button" class="btn btn-outline btn-sm" onclick="copyPhone('+923315000536')">Copy</button>
+            </div>
+            <div style="margin-top:14px; display:flex; flex-direction:column; gap:10px;">
+              <a id="svc-aside-wa" href="https://wa.me/923335041829" target="_blank" rel="noopener" class="btn btn-wa btn-lg" style="width:100%;"><i class="fa-brands fa-whatsapp"></i>WhatsApp for Quote</a>
+              <button type="button" class="btn btn-navy" style="width:100%;" onclick="openCityPage('islamabad')"><i class="fa-solid fa-location-dot" style="color:var(--gold);"></i>View Islamabad Areas</button>
+              <button type="button" class="btn btn-outline" style="width:100%;" onclick="openCityPage('rawalpindi')"><i class="fa-solid fa-location-dot" style="color:var(--crimson);"></i>View Rawalpindi Areas</button>
+            </div>
+          </aside>
+        </div>
+
+        <div style="margin-top:40px;">
+          <div class="section-head">
+            <div><span class="eyebrow">Explore More</span><h2 class="section-title">Other Household Services</h2></div>
+            <button type="button" class="btn btn-outline btn-sm" onclick="navigateTo('services')">All Services</button>
+          </div>
+          <div id="svc-related-grid" class="grid-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AREAS WE SERVE HUB PAGE -->
+    <section id="page-areas" class="page-section">
+      <div class="page-banner"><div class="container"><span class="eyebrow" style="color:var(--gold);">Twin Cities Coverage</span><h1>Serving Islamabad &amp; Rawalpindi</h1><p>Trusted Homes, Verified Hands — select a city to open its dedicated coverage page and browse all covered sectors.</p></div></div>
+      <div class="section container">
+        <div class="grid-2">
+          <article class="card area-city-card is-clickable" onclick="openCityPage('islamabad')">
+            <div class="card-img">
+              <img src="images/area-islamabad.webp" alt="Faisal Mosque and Islamabad skyline" loading="lazy" />
+              <span class="area-city-badge"><i class="fa-solid fa-location-dot"></i>Islamabad</span>
+            </div>
+            <div class="card-body">
+              <h3>Islamabad</h3>
+              <p>Verified domestic staff across sectors F, E, G, I, DHA Islamabad, Bahria Town, and nearby societies.</p>
+              <span class="card-detail-link">Open Islamabad Page <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="card-foot">
+              <button type="button" class="btn btn-navy" onclick="event.stopPropagation(); openCityPage('islamabad')"><i class="fa-solid fa-arrow-up-right-from-square"></i>View Areas</button>
+            </div>
+          </article>
+
+          <article class="card area-city-card is-clickable" onclick="openCityPage('rawalpindi')">
+            <div class="card-img">
+              <img src="images/area-rawalpindi.webp" alt="Rawalpindi city and residential communities" loading="lazy" />
+              <span class="area-city-badge"><i class="fa-solid fa-location-dot"></i>Rawalpindi</span>
+            </div>
+            <div class="card-body">
+              <h3>Rawalpindi</h3>
+              <p>Screened home staff across Cantt, Bahria Town, DHA Rawalpindi, Chaklala, and surrounding areas.</p>
+              <span class="card-detail-link">Open Rawalpindi Page <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <div class="card-foot">
+              <button type="button" class="btn btn-navy" onclick="event.stopPropagation(); openCityPage('rawalpindi')"><i class="fa-solid fa-arrow-up-right-from-square"></i>View Areas</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="placement-strip">
+          <div class="placement-strip-head">
+            <h3>How placements work across the twin cities</h3>
+            <span>Live-in • 8 / 10 / 12 / 24-Hour Shifts</span>
+          </div>
+          <div class="placement-grid">
+            <div class="placement-item"><i class="fa-solid fa-id-card"></i><div><h4>Verified Profiles</h4><p>CNIC, police clearance, and guarantor checks completed before shortlisting.</p></div></div>
+            <div class="placement-item"><i class="fa-solid fa-comments"></i><div><h4>Quick Interviews</h4><p>Speak with or meet shortlisted candidates to align duties before placement.</p></div></div>
+            <div class="placement-item"><i class="fa-solid fa-clock"></i><div><h4>Flexible Shifts</h4><p>Choose Live-in or 8, 10, 12, or 24-hour schedules tailored to your home.</p></div></div>
+            <div class="placement-item"><i class="fa-solid fa-arrows-rotate"></i><div><h4>Replacement Support</h4><p>Dedicated replacement assistance under your agreed placement terms.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEDICATED FULL CITY & AREA PAGE (Dynamic Hero Photo for Islamabad / Rawalpindi) -->
+    <section id="page-city-detail" class="page-section">
+      <div class="detail-hero">
+        <img id="city-hero-img" class="detail-hero-bg" src="images/area-islamabad.webp" alt="" />
+        <div class="detail-hero-overlay"></div>
+        <div class="container">
+          <div class="detail-hero-inner">
+            <div class="breadcrumb">
+              <button type="button" onclick="navigateTo('home')">Home</button>
+              <span>/</span>
+              <button type="button" onclick="navigateTo('areas')">Areas We Serve</button>
+              <span>/</span>
+              <button type="button" id="city-crumb-city" onclick="openCityPage(currentCityKey)">Islamabad</button>
+              <span id="city-crumb-sep" style="display:none;">/</span>
+              <span id="city-crumb-sector" style="display:none;"></span>
+            </div>
+            <div class="hero-badge"><i class="fa-solid fa-location-dot"></i><span id="city-hero-eyebrow">Service Area • Verified Staff</span></div>
+            <h1 id="city-hero-title">Maid Services in <span>Islamabad</span></h1>
+            <p id="city-hero-desc"></p>
+            <div class="detail-hero-ctas">
+              <a id="city-hero-wa" href="https://wa.me/923335041829" target="_blank" rel="noopener" class="btn btn-wa btn-lg"><i class="fa-brands fa-whatsapp"></i>Request Staff on WhatsApp</a>
+              <a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')" class="btn btn-gold btn-lg"><i class="fa-solid fa-phone"></i>Call Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section container">
+        <div class="area-card" style="margin-bottom:28px;">
+          <div class="section-head" style="margin-bottom:14px;">
+            <div>
+              <span class="eyebrow" id="city-pills-eyebrow">Covered Neighborhoods</span>
+              <h2 class="section-title" style="font-size:22px;" id="city-pills-title">Select Your Sector in Islamabad</h2>
+            </div>
+            <button type="button" id="city-switch-btn" class="btn btn-outline btn-sm" onclick="switchCityPage()">Switch to Rawalpindi</button>
+          </div>
+          <div id="city-sector-pills" class="pill-wrap"></div>
+        </div>
+
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Available Roles</span>
+            <h2 class="section-title" id="city-services-title">Verified Staff Available in Islamabad</h2>
+            <p class="section-tagline">Click any service card to view its full dedicated page.</p>
+          </div>
+        </div>
+        <div id="city-services-grid" class="grid-3"></div>
+
+        <div class="placement-strip">
+          <div class="placement-strip-head">
+            <h3 id="city-placement-title">How placements work in Islamabad</h3>
+            <span>Live-in • 8 / 10 / 12 / 24-Hour Shifts</span>
+          </div>
+          <div class="placement-grid">
+            <div class="placement-item"><i class="fa-solid fa-id-card"></i><div><h4>Verified Profiles</h4><p>CNIC, police clearance, and guarantor checks completed before shortlisting.</p></div></div>
+            <div class="placement-item"><i class="fa-solid fa-comments"></i><div><h4>Quick Interviews</h4><p>Speak with or meet shortlisted candidates to align duties before placement.</p></div></div>
+            <div class="placement-item"><i class="fa-solid fa-clock"></i><div><h4>Flexible Shifts</h4><p>Choose Live-in or 8, 10, 12, or 24-hour schedules tailored to your home.</p></div></div>
+            <div class="placement-item"><i class="fa-solid fa-arrows-rotate"></i><div><h4>Replacement Support</h4><p>Dedicated replacement assistance under your agreed placement terms.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-about" class="page-section">
+      <div class="page-banner"><div class="container"><span class="eyebrow" style="color:var(--gold);">Trust &amp; Safety</span><h1>About &amp; Verification Standards</h1><p>Screened. Verified. Placed with Care — focused on family peace of mind through documented checks and clear replacement support.</p></div></div>
+      <div class="section container grid-2">
+        <div class="area-card"><h3>1. CNIC &amp; Identity Check</h3><p style="font-size:13.5px; color:var(--muted);">Review of CNIC records and personal identification details prior to candidate shortlisting.</p></div>
+        <div class="area-card"><h3>2. Police &amp; Background Verification</h3><p style="font-size:13.5px; color:var(--muted);">Background verification checks supporting safer household placements across the Twin Cities.</p></div>
+        <div class="area-card"><h3>3. Guarantor &amp; Address Record</h3><p style="font-size:13.5px; color:var(--muted);">Guarantor details and residential background records maintained on file.</p></div>
+        <div class="area-card"><h3>4. Free Replacement Guarantee</h3><p style="font-size:13.5px; color:var(--muted);">Replacement candidate support within the covered agreement period if a placement is not suitable.</p></div>
+      </div>
+    </section>
+
+    <section id="page-apply" class="page-section">
+      <div class="page-banner"><div class="container"><span class="eyebrow" style="color:var(--gold);">Careers &amp; Staff Registration</span><h1>Apply Online as Domestic Staff</h1><p>Apply for Housemaid, Cook, Nanny, Elderly Care, or Driver roles in Islamabad or Rawalpindi.</p></div></div>
+      <div class="section container">
+        <form id="worker-apply-form" class="form-card" onsubmit="handleWorkerApply(event)">
+          <div class="form-group"><label for="wk-name">Full Name *</label><input id="wk-name" type="text" required placeholder="Enter full name" /></div>
+          <div class="form-group"><label for="wk-phone">Phone / WhatsApp Number *</label><input id="wk-phone" type="tel" required placeholder="03XX-XXXXXXX" /></div>
+          <div class="form-group">
+            <label for="wk-role">Job Role *</label>
+            <select id="wk-role">
+              <option value="Housemaid">Housemaid / Housekeeping</option>
+              <option value="Cook / Chef">Cook / Chef</option>
+              <option value="Nanny / Babysitter">Nanny / Babysitter</option>
+              <option value="Elderly / Patient Care">Elderly / Patient Care</option>
+              <option value="Driver / Helper">Driver / Helper</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="wk-city">Preferred Area / City *</label><input id="wk-city" type="text" required placeholder="Islamabad, Rawalpindi, Bahria Town, or Wah Cantt" /></div>
+          <div class="form-group"><label for="wk-exp">Experience &amp; Shift Preference</label><textarea id="wk-exp" rows="3" placeholder="Years of experience; part-time, full-time, or live-in"></textarea></div>
+          <button type="submit" class="btn btn-wa btn-lg" style="width:100%;"><i class="fa-brands fa-whatsapp"></i>Submit Application on WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="page-faqs" class="page-section">
+      <div class="page-banner"><div class="container"><span class="eyebrow" style="color:var(--gold);">Clear Answers</span><h1>Frequently Asked Questions</h1></div></div>
+      <div class="section container" style="max-width:760px;">
+        <details class="faq-item" open><summary>Why is placement quote-based instead of fixed pricing?</summary><p>Household requirements vary by role, shift hours, and sector across Islamabad and Rawalpindi, so we share a tailored quote on WhatsApp or call.</p></details>
+        <details class="faq-item"><summary>How does the Free Replacement Guarantee work?</summary><p>If a placed staff member is not a suitable match or leaves within the covered agreement period, we arrange a replacement candidate under your placement terms.</p></details>
+        <details class="faq-item"><summary>Which areas do you cover?</summary><p>We serve Islamabad sectors as well as Rawalpindi areas including Bahria Town, DHA, Chaklala Scheme III, and Wah Cantt.</p></details>
+      </div>
+    </section>
+
+    <section id="page-contact" class="page-section">
+      <div class="page-banner"><div class="container"><span class="eyebrow" style="color:var(--gold);">Direct Contact</span><h1>Contact Sahara Maid Services</h1><p>Trusted Homes, Verified Hands — Serving Islamabad &amp; Rawalpindi.</p></div></div>
+      <div class="section container grid-2">
+        <div class="area-card">
+          <h3>Direct Phone &amp; WhatsApp</h3>
+          <p style="margin:10px 0; font-size:15px; font-weight:700; color:var(--navy);"><i class="fa-solid fa-phone" style="color:var(--gold); margin-right:8px;"></i><a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')">0333-5041829</a></p>
+          <p style="margin:10px 0; font-size:15px; font-weight:700; color:var(--navy);"><i class="fa-solid fa-phone" style="color:var(--gold); margin-right:8px;"></i><a href="tel:+923315000536" onclick="handlePhoneClick(event, '+923315000536')">0331-5000536</a></p>
+          <div style="margin-top:18px; display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services" target="_blank" rel="noopener" class="btn btn-wa btn-lg"><i class="fa-brands fa-whatsapp"></i>Chat on WhatsApp</a>
+            <button type="button" class="btn btn-outline" onclick="copyPhone('+923335041829')"><i class="fa-regular fa-copy"></i>Copy Number</button>
+          </div>
+        </div>
+        <div class="area-card">
+          <h3>Location Map</h3>
+          <p style="font-size:13.5px; color:var(--muted); margin-bottom:12px;">Explore our pinned location for Sahara Maid Service Agency directly on the map below.</p>
+          <div class="map-frame">
+            <iframe title="Sahara Maid Service Agency Location Map" src="https://maps.google.com/maps?q=33.6731635,72.9835631&amp;z=16&amp;output=embed" loading="lazy" allowfullscreen="" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="font-display" style="font-size:18px; font-weight:800; color:var(--white); margin-bottom:4px;">SAHARA <span style="color:var(--gold);">MAID SERVICES</span></p>
+          <p class="footer-tagline">Screened. Verified. Placed with Care.</p>
+          <p style="font-size:13px; color:#CBD5E1;">Trusted Homes, Verified Hands — CNIC &amp; Police checked domestic staff for Islamabad and Rawalpindi, backed by our Free Replacement Guarantee.</p>
+          <div class="footer-brand-ctas">
+            <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20need%20verified%20home%20staff." target="_blank" rel="noopener" class="btn btn-wa btn-sm"><i class="fa-brands fa-whatsapp"></i>WhatsApp Us</a>
+            <a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')" class="btn btn-gold btn-sm"><i class="fa-solid fa-phone"></i>Call Now</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-title">Quick Links</p>
+          <div class="footer-links">
+            <button type="button" onclick="navigateTo('home')">Home</button>
+            <button type="button" onclick="navigateTo('services')">Services</button>
+            <button type="button" onclick="navigateTo('areas')">Areas We Serve</button>
+            <button type="button" onclick="navigateTo('about')">About &amp; Verification</button>
+            <button type="button" onclick="navigateTo('apply')">Apply as Staff</button>
+            <button type="button" onclick="navigateTo('faqs')">FAQs</button>
+            <button type="button" onclick="navigateTo('contact')">Contact</button>
+          </div>
+        </div>
+        <div>
+          <p class="footer-title">Areas &amp; Services</p>
+          <div class="footer-links">
+            <button type="button" onclick="openServicePage('maid')">Housemaids &amp; Housekeeping</button>
+            <button type="button" onclick="openServicePage('cook')">Cooks &amp; Chefs</button>
+            <button type="button" onclick="openServicePage('nanny')">Nannies &amp; Babysitters</button>
+            <button type="button" onclick="openServicePage('elderly')">Elderly &amp; Patient Care</button>
+            <button type="button" onclick="openServicePage('driver')">Drivers &amp; Helpers</button>
+            <button type="button" onclick="openCityPage('islamabad')"><i class="fa-solid fa-location-dot" style="color:var(--gold); font-size:11px;"></i>Islamabad Areas</button>
+            <button type="button" onclick="openCityPage('rawalpindi')"><i class="fa-solid fa-location-dot" style="color:var(--gold); font-size:11px;"></i>Rawalpindi Areas</button>
+          </div>
+        </div>
+        <div>
+          <p class="footer-title">Direct Contact &amp; Social</p>
+          <div class="footer-contact-line"><i class="fa-solid fa-phone"></i><a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')">0333-5041829</a></div>
+          <div class="footer-contact-line"><i class="fa-solid fa-phone"></i><a href="tel:+923315000536" onclick="handlePhoneClick(event, '+923315000536')">0331-5000536</a></div>
+          <div class="footer-contact-line"><i class="fa-solid fa-map-location-dot"></i><span>Serving Islamabad, Rawalpindi, Bahria Town, DHA &amp; Wah Cantt</span></div>
+          <div class="social-row">
+            <a href="#" class="social-icon-btn" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20need%20verified%20home%20staff." target="_blank" rel="noopener" class="social-icon-btn" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.google.com/maps/place/Sahara+Maid+Service+Agency/@33.6731635,72.9835631,17z/data=!3m1!4b1!4m6!3m5!1s0x38dfbd4007ecdefd:0x1d4e2e18e2eea4ea!8m2!3d33.6731635!4d72.9835631!16s%2Fg%2F11p2_yd2wf?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="social-icon-btn" aria-label="Google Maps Location" title="Google Maps Location"><i class="fa-solid fa-location-dot"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Sahara Maid Services • Islamabad &amp; Rawalpindi</span>
+        <span>Quote-Based Placement • Free Replacement Guarantee</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')" class="fab fab-call" aria-label="Call Now"><i class="fa-solid fa-phone"></i></a>
+    <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20need%20verified%20home%20staff." target="_blank" rel="noopener" class="fab fab-wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+
+  <div class="mobile-split-bar">
+    <a href="https://wa.me/923335041829?text=Assalam-o-Alaikum%20Sahara%20Maid%20Services%2C%20I%20need%20verified%20home%20staff." target="_blank" rel="noopener" class="btn btn-wa">
+      <i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span>
+    </a>
+    <a href="tel:+923335041829" onclick="handlePhoneClick(event, '+923335041829')" class="btn btn-navy"><i class="fa-solid fa-phone"></i><span>Call</span></a>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const SLIDES = [
+      {
+        eyebrow: '100% CNIC & Police Verified • Twin Cities',
+        heading: 'Dependable <span>Housemaids</span> &amp; Home Care for Families',
+        desc: 'Thoughtfully screened domestic staff for daily housekeeping, cooking, child care, elderly support, and driving across Islamabad and Rawalpindi.',
+        wa: 'Assalam-o-Alaikum Sahara Maid Services, I need a Housemaid.'
+      },
+      {
+        eyebrow: 'Hygienic Kitchen Support • Twin Cities',
+        heading: 'Experienced <span>Home Cooks &amp; Chefs</span> for Daily Meals',
+        desc: 'Clean, reliable cooks prepared for everyday family meals and traditional dishes, backed by our Free Replacement Guarantee.',
+        wa: 'Assalam-o-Alaikum Sahara Maid Services, I need a Home Cook or Chef.'
+      },
+      {
+        eyebrow: 'Gentle Child Care • Trusted Nannies',
+        heading: 'Attentive <span>Babysitters &amp; Nannies</span> for Your Children',
+        desc: 'Screened nannies and babysitters supporting feeding, hygiene, daily play routines, and calm supervision.',
+        wa: 'Assalam-o-Alaikum Sahara Maid Services, I need a Nanny or Babysitter.'
+      },
+      {
+        eyebrow: 'Safe Daily Commute • Licensed Staff',
+        heading: 'Reliable <span>Drivers &amp; Helpers</span> in Islamabad &amp; Rawalpindi',
+        desc: 'Verified drivers familiar with Twin Cities routes alongside dependable household helpers.',
+        wa: 'Assalam-o-Alaikum Sahara Maid Services, I need a Driver or Helper.'
+      }
+    ];
+
+    const SERVICES_DATA = {
+      maid: {
+        eyebrow: 'Housekeeping • Twin Cities',
+        title: 'Housemaids & Housekeeping',
+        shortDesc: 'Daily Room Upkeep, Sweeping, Mopping, Dishwashing, Laundry, and Neat Household Maintenance.',
+        image: 'images/card-maid.webp',
+        overview: 'Dependable daily cleaning and home upkeep staff trained to maintain a neat, comfortable household across Islamabad and Rawalpindi.',
+        duties: [
+          'Sweeping, mopping & dusting all rooms',
+          'Kitchen & washroom cleaning',
+          'Dishwashing & countertop upkeep',
+          'Laundry, folding & ironing',
+          'Bed-making & general tidying',
+          'Routine household support as agreed'
+        ],
+        shifts: ['Part-time', '8-Hour Shift', '10-Hour Shift', '12-Hour Shift', '24/7 Live-in'],
+        wa: 'Assalam-o-Alaikum Sahara Maid Services, I would like to book a verified Housemaid.'
+      },
+      cook: {
+        eyebrow: 'Kitchen Care • Twin Cities',
+        title: 'Cooks & Chefs',
+        shortDesc: 'Clean, Reliable Cooks for Everyday Family Meals, Traditional Dishes, and Hygienic Kitchen Care.',
+        image: 'images/card-cook.webp',
+        overview: 'Clean, experienced home cooks for fresh daily family meals, traditional Pakistani dishes, and hygienic kitchen management.',
+        duties: [
+          'Breakfast, lunch & dinner preparation',
+          'Traditional Pakistani & homestyle meals',
+          'Fresh roti, paratha & snack prep',
+          'Grocery list & pantry organization',
+          'Hygienic food handling & storage',
+          'Post-cooking stove & counter cleanup'
+        ],
+        shifts: ['Part-time', '8-Hour Shift', '10-Hour Shift', '12-Hour Shift', '24/7 Live-in'],
+        wa: 'Assalam-o-Alaikum Sahara Maid Services, I would like to book a verified Cook or Chef.'
+      },
+      nanny: {
+        eyebrow: 'Child Care • Twin Cities',
+        title: 'Nannies & Babysitters',
+        shortDesc: 'Screened Nannies and Babysitters Supporting Feeding Routines, Hygiene, Playtime, and Safe Supervision.',
+        image: 'images/card-nanny.webp',
+        overview: 'Gentle, attentive nannies and babysitters screened for safe child supervision, daily feeding routines, and supportive playtime.',
+        duties: [
+          'Safe, attentive child supervision',
+          'Bottle, meal & snack feeding routines',
+          'Diaper changes & child hygiene care',
+          'Nap-time & sleep schedule support',
+          'Age-appropriate play & engagement',
+          'Tidying toys, nursery & kids clothes'
+        ],
+        shifts: ['Part-time', '8-Hour Shift', '10-Hour Shift', '12-Hour Shift', '24/7 Live-in'],
+        wa: 'Assalam-o-Alaikum Sahara Maid Services, I would like to book a verified Nanny or Babysitter.'
+      },
+      elderly: {
+        eyebrow: 'Senior Support • Twin Cities',
+        title: 'Elderly & Patient Care',
+        shortDesc: 'Respectful Daily Home Assistance for Seniors—Mobility Support, Comfort, and Routine Companionship.',
+        image: 'images/card-elderly.webp',
+        overview: 'Respectful, non-clinical home attendants providing daily comfort, mobility help, and dependable companionship for seniors and recovering family members.',
+        duties: [
+          'Walking & gentle mobility assistance',
+          'Personal hygiene & dressing support',
+          'Meal prep & feeding assistance',
+          'Timely water & medication reminders',
+          'Room upkeep & bedding comfort',
+          'Attentive daily companionship'
+        ],
+        shifts: ['Part-time', '12-Hour Shift', '24/7 Live-in'],
+        wa: 'Assalam-o-Alaikum Sahara Maid Services, I would like to book Elderly or Patient Care staff.'
+      },
+      driver: {
+        eyebrow: 'Transport & Support • Twin Cities',
+        title: 'Drivers & Helpers',
+        shortDesc: 'Licensed Drivers for Islamabad & Rawalpindi Routes Along With Dependable Household Helpers.',
+        image: 'images/card-driver.webp',
+        overview: 'Licensed, verified family drivers familiar with Islamabad and Rawalpindi routes, alongside dependable household helpers for errands and daily support.',
+        duties: [
+          'Safe family & office daily commute',
+          'School pick-up & drop-off routines',
+          'Knowledge of Islamabad & Rawalpindi routes',
+          'Routine car wash & cleanliness checks',
+          'Errands & grocery pickup support',
+          'Punctual, courteous conduct'
+        ],
+        shifts: ['Part-time', '10-Hour Shift', '12-Hour Shift', '24/7 Live-in'],
+        wa: 'Assalam-o-Alaikum Sahara Maid Services, I would like to book a verified Driver or Helper.'
+      }
+    };
+
+    const CITIES_DATA = {
+      islamabad: {
+        name: 'Islamabad',
+        image: 'images/area-islamabad.webp',
+        eyebrow: 'Service Area • Islamabad',
+        desc: 'Verified housemaids, cooks, nannies, elderly care attendants, and drivers placed across all Islamabad sectors and residential societies.',
+        otherKey: 'rawalpindi',
+        otherName: 'Rawalpindi',
+        sectors: [
+          'F-6', 'F-7', 'F-8', 'F-10', 'F-11', 'F-17',
+          'G-6 to G-15', 'E-7', 'E-11',
+          'I-8', 'I-9', 'I-10', 'I-14',
+          'DHA Islamabad', 'Bahria Town', 'Gulberg Greens',
+          'B-17 Multi Gardens', 'D-12', 'PWD Housing',
+          'Park Road', 'Bani Gala', 'Tarnol'
+        ]
+      },
+      rawalpindi: {
+        name: 'Rawalpindi',
+        image: 'images/area-rawalpindi.webp',
+        eyebrow: 'Service Area • Rawalpindi',
+        desc: 'CNIC & police-verified domestic staff available across Rawalpindi Cantt, Bahria Town, DHA Rawalpindi, Chaklala, and surrounding communities.',
+        otherKey: 'islamabad',
+        otherName: 'Islamabad',
+        sectors: [
+          'Saddar', 'Satellite Town', 'Westridge', 'Commercial Market',
+          'Raja Bazaar', 'Committee Chowk', 'Chaklala', 'Scheme 3',
+          'Askari 11', 'Askari 14', 'Lalazar', 'Tench Bhata',
+          'Bahria Town Rawalpindi', 'DHA Rawalpindi', 'Peshawar Road',
+          'G.T. Road', 'Rawal Road', 'Adiala Road', 'Dhamial', 'Kalma Chowk'
+        ]
+      }
+    };
+
+    let currentSlide = 0;
+    let slideTimer = null;
+    let currentCityKey = 'islamabad';
+    const track = document.getElementById('hero-track');
+    const textWrap = document.getElementById('hero-text-wrap');
+    const dots = document.querySelectorAll('.hero-dot');
+
+    function updateHero() {
+      track.style.transform = 'translateX(-' + (currentSlide * 100) + '%)';
+      const s = SLIDES[currentSlide];
+      textWrap.classList.add('is-fading');
+      setTimeout(() => {
+        document.getElementById('hero-eyebrow').textContent = s.eyebrow;
+        document.getElementById('hero-heading').innerHTML = s.heading;
+        document.getElementById('hero-desc').textContent = s.desc;
+        document.getElementById('hero-wa').href = 'https://wa.me/923335041829?text=' + encodeURIComponent(s.wa);
+        textWrap.classList.remove('is-fading');
+      }, 170);
+      dots.forEach((d, i) => d.classList.toggle('is-active', i === currentSlide));
+    }
+
+    function goToSlide(idx) {
+      currentSlide = ((idx % SLIDES.length) + SLIDES.length) % SLIDES.length;
+      updateHero();
+      restartTimer();
+    }
+
+    function restartTimer() {
+      clearInterval(slideTimer);
+      slideTimer = setInterval(() => goToSlide(currentSlide + 1), 5200);
+    }
+
+    const heroEl = document.getElementById('hero-slider');
+    let touchStartX = 0;
+    heroEl.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+    heroEl.addEventListener('touchend', (e) => {
+      const diff = touchStartX - e.changedTouches[0].screenX;
+      if (Math.abs(diff) > 45) {
+        if (diff > 0) goToSlide(currentSlide + 1);
+        else goToSlide(currentSlide - 1);
+      }
+    }, { passive: true });
+
+    function showSection(sectionId, activeNavKey) {
+      document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('is-visible'));
+      const target = document.getElementById(sectionId);
+      if (target) target.classList.add('is-visible');
+      document.querySelectorAll('.nav-item').forEach(b => b.classList.remove('is-active'));
+      if (activeNavKey) {
+        const activeBtn = document.getElementById('nav-' + activeNavKey);
+        if (activeBtn) activeBtn.classList.add('is-active');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function navigateTo(pageKey, skipHash) {
+      showSection('page-' + pageKey, pageKey);
+      if (!skipHash) {
+        history.pushState(null, '', '#' + pageKey);
+      }
+    }
+
+    function renderServiceCard(key, locationLabel) {
+      const s = SERVICES_DATA[key];
+      const waMsg = locationLabel
+        ? 'Assalam-o-Alaikum Sahara Maid Services, I need a verified ' + s.title + ' in ' + locationLabel + '.'
+        : s.wa;
+      return (
+        '<article class="card is-clickable" onclick="openServicePage(\'' + key + '\')">' +
+          '<div class="card-img"><img src="' + s.image + '" alt="' + s.title + '" loading="lazy" /></div>' +
+          '<div class="card-body">' +
+            '<h3>' + s.title + '</h3>' +
+            '<p>' + s.shortDesc + '</p>' +
+            '<span class="card-detail-link">View Full Page <i class="fa-solid fa-arrow-right"></i></span>' +
+          '</div>' +
+          '<div class="card-foot">' +
+            '<a href="https://wa.me/923335041829?text=' + encodeURIComponent(waMsg) + '" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>' +
+            '<a href="tel:+923335041829" onclick="event.stopPropagation(); handlePhoneClick(event, \'+923335041829\')" class="btn btn-navy"><i class="fa-solid fa-phone"></i>Call</a>' +
+          '</div>' +
+        '</article>'
+      );
+    }
+
+    function openServicePage(key, skipHash) {
+      const s = SERVICES_DATA[key];
+      if (!s) return;
+
+      const heroImg = document.getElementById('svc-hero-img');
+      heroImg.src = s.image;
+      heroImg.alt = s.title;
+      document.getElementById('svc-crumb').textContent = s.title;
+      document.getElementById('svc-hero-eyebrow').textContent = s.eyebrow;
+      document.getElementById('svc-hero-title').textContent = s.title;
+      document.getElementById('svc-hero-overview').textContent = s.overview;
+      document.getElementById('svc-detail-included').textContent = s.overview;
+      document.getElementById('svc-aside-title').textContent = 'Book ' + s.title;
+
+      const waUrl = 'https://wa.me/923335041829?text=' + encodeURIComponent(s.wa);
+      document.getElementById('svc-hero-wa').href = waUrl;
+      document.getElementById('svc-aside-wa').href = waUrl;
+
+      document.getElementById('svc-detail-duties').innerHTML = s.duties
+        .map(d => '<li><i class="fa-solid fa-check"></i><span>' + d + '</span></li>')
+        .join('');
+      document.getElementById('svc-detail-shifts').innerHTML = s.shifts
+        .map(sh => '<span class="svc-shift-pill">' + sh + '</span>')
+        .join('');
+
+      document.getElementById('svc-related-grid').innerHTML = Object.keys(SERVICES_DATA)
+        .filter(k => k !== key)
+        .slice(0, 3)
+        .map(k => renderServiceCard(k, ''))
+        .join('');
+
+      showSection('page-service-detail', 'services');
+      if (!skipHash) {
+        history.pushState(null, '', '#service/' + key);
+      }
+    }
+
+    function openCityPage(cityKey, sectorName, skipHash) {
+      const c = CITIES_DATA[cityKey];
+      if (!c) return;
+      currentCityKey = cityKey;
+
+      const locationLabel = sectorName ? (sectorName + ', ' + c.name) : c.name;
+      const heroImg = document.getElementById('city-hero-img');
+      heroImg.src = c.image;
+      heroImg.alt = c.name + ' service area';
+
+      document.getElementById('city-crumb-city').textContent = c.name;
+      const sepEl = document.getElementById('city-crumb-sep');
+      const secEl = document.getElementById('city-crumb-sector');
+      if (sectorName) {
+        sepEl.style.display = 'inline';
+        secEl.style.display = 'inline';
+        secEl.textContent = sectorName;
+      } else {
+        sepEl.style.display = 'none';
+        secEl.style.display = 'none';
+      }
+
+      document.getElementById('city-hero-eyebrow').textContent = sectorName
+        ? ('Service Area • ' + c.name + ' • ' + sectorName)
+        : c.eyebrow;
+      document.getElementById('city-hero-title').innerHTML = sectorName
+        ? ('Maid Services in <span>' + sectorName + '</span>')
+        : ('Maid Services in <span>' + c.name + '</span>');
+      document.getElementById('city-hero-desc').textContent = sectorName
+        ? ('Verified housemaids, cooks, nannies, elderly care attendants, and drivers available in ' + sectorName + ', ' + c.name + '. CNIC & police checked with Free Replacement Guarantee.')
+        : c.desc;
+
+      const waMsg = 'Assalam-o-Alaikum Sahara Maid Services, I need verified staff in ' + locationLabel + '.';
+      document.getElementById('city-hero-wa').href = 'https://wa.me/923335041829?text=' + encodeURIComponent(waMsg);
+
+      document.getElementById('city-pills-title').textContent = 'Select Your Area in ' + c.name;
+      document.getElementById('city-switch-btn').textContent = 'Switch to ' + c.otherName;
+      document.getElementById('city-services-title').textContent = 'Verified Staff Available in ' + (sectorName || c.name);
+      document.getElementById('city-placement-title').textContent = 'How placements work in ' + (sectorName || c.name);
+
+      document.getElementById('city-sector-pills').innerHTML = c.sectors.map(sec => {
+        const isActive = sectorName && sec.toLowerCase() === sectorName.toLowerCase();
+        return '<button type="button" class="pill' + (isActive ? ' is-active' : '') + '" onclick="openCityPage(\'' + cityKey + '\', ' + JSON.stringify(sec).replace(/"/g, '&quot;') + ')">' + sec + '</button>';
+      }).join('');
+
+      document.getElementById('city-services-grid').innerHTML = Object.keys(SERVICES_DATA)
+        .map(k => renderServiceCard(k, locationLabel))
+        .join('');
+
+      showSection('page-city-detail', 'areas');
+      if (!skipHash) {
+        const hashPath = sectorName
+          ? ('#area/' + cityKey + '/' + encodeURIComponent(sectorName))
+          : ('#area/' + cityKey);
+        history.pushState(null, '', hashPath);
+      }
+    }
+
+    function switchCityPage() {
+      const other = CITIES_DATA[currentCityKey].otherKey;
+      openCityPage(other);
+    }
+
+    function handleHashRoute() {
+      const raw = (window.location.hash || '#home').replace(/^#/, '');
+      if (raw.startsWith('service/')) {
+        const key = raw.split('/')[1];
+        if (SERVICES_DATA[key]) { openServicePage(key, true); return; }
+      }
+      if (raw.startsWith('area/')) {
+        const parts = raw.split('/');
+        const cityKey = parts[1];
+        const sector = parts[2] ? decodeURIComponent(parts[2]) : '';
+        if (CITIES_DATA[cityKey]) { openCityPage(cityKey, sector, true); return; }
+      }
+      const validPages = ['home', 'services', 'areas', 'about', 'apply', 'faqs', 'contact'];
+      if (validPages.includes(raw)) {
+        navigateTo(raw, true);
+      } else {
+        navigateTo('home', true);
+      }
+    }
+
+    window.addEventListener('hashchange', handleHashRoute);
+
+    function toggleMobileMenu(force) {
+      const drawer = document.getElementById('mobile-drawer');
+      const icon = document.getElementById('menu-icon');
+      const open = typeof force === 'boolean' ? force : !drawer.classList.contains('is-open');
+      drawer.classList.toggle('is-open', open);
+      icon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('is-show');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.remove('is-show'), 2600);
+    }
+
+    function copyPhone(num) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(num).catch(() => {});
+      }
+      showToast('Copied ' + num + ' for desktop calling');
+    }
+
+    function handlePhoneClick(e, num) {
+      const isTouch = window.matchMedia('(pointer: coarse)').matches;
+      if (!isTouch) {
+        copyPhone(num);
+      }
+    }
+
+    function handleWorkerApply(e) {
+      e.preventDefault();
+      const name = document.getElementById('wk-name').value.trim();
+      const phone = document.getElementById('wk-phone').value.trim();
+      const role = document.getElementById('wk-role').value;
+      const city = document.getElementById('wk-city').value.trim();
+      const exp = document.getElementById('wk-exp').value.trim();
+      const lines = [
+        'New Staff Application — Sahara Maid Services',
+        'Name: ' + name,
+        'Phone: ' + phone,
+        'Role: ' + role,
+        'Area: ' + city,
+        'Experience: ' + (exp || 'Not provided')
+      ];
+      window.open('https://wa.me/923335041829?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+    }
+
+    updateHero();
+    restartTimer();
+    if (window.location.hash) {
+      handleHashRoute();
+    }
+  </script>
+</body>
+</html>
