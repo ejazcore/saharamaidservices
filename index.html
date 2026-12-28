@@ -587,7 +587,7 @@
     .toast.is-show { opacity: 1; transform: translateX(-50%) translateY(0); }
     @media (min-width: 768px) { .toast { bottom: 24px; } }
   </style>
-<link rel="icon" type="image/png" href="logo.png" /><style>.nav-bar{height:88px}.brand{gap:0}.site-logo{display:block;height:64px;width:auto;max-width:260px;object-fit:contain}@media (max-width:768px){.nav-bar{height:72px;flex-direction:row;flex-wrap:nowrap}.brand{min-width:0}.header-actions,.menu-toggle{flex-shrink:0}.site-logo{height:50px;max-width:200px}}</style></head>
+<link rel="icon" type="image/png" href="logo.png" /><style>.nav-bar{height:120px;min-height:120px;padding:8px 0;align-items:center;background:#fff}.brand{gap:0;background:#fff;overflow:visible}.site-header{background:#fff;overflow:visible}.site-logo{display:block;height:104px;width:auto;object-fit:contain}@media (max-width:768px){.nav-bar{height:104px;min-height:104px;padding:8px 0;flex-direction:row;flex-wrap:nowrap;align-items:center;justify-content:space-between;background:#fff}.brand{min-width:0}.header-actions,.menu-toggle{flex-shrink:0}.site-logo{height:88px}}</style></head>
 <body>
 
   <div class="top-strip">
@@ -604,20 +604,8 @@
     <div class="container nav-bar">
        
       <button type="button" class="brand" onclick="navigateTo('home')">
-        <img class="site-logo" src="logo-header.png" alt="Sahara Maid Services" />
-           
-             
-             
-             
-           
-        </div>
-        <div>
-           
-           
-        </div>
-      </button>
-
-      <nav class="nav-links" aria-label="Main Navigation">
+        <img class="site-logo" src="logo.png" alt="Sahara Maid Services" />
+      </button> <nav class="nav-links" aria-label="Main Navigation">
         <button type="button" id="nav-home" class="nav-item is-active" onclick="navigateTo('home')">Home</button>
         <button type="button" id="nav-services" class="nav-item" onclick="navigateTo('services')">Services</button>
         <button type="button" id="nav-areas" class="nav-item" onclick="navigateTo('areas')">Areas We Serve</button>
