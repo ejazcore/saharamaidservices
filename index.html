@@ -1549,3 +1549,5 @@
 </script>
 
 <script>(function(){var M={'Batman':'images/09_batman.jpg','Chowkidar':'images/10_chowkidar.jpg'};document.querySelectorAll('.grid-2 .card,#page-home .grid-3 .card').forEach(function(c){var h=c.querySelector('h3'),img=c.querySelector('img');if(h&&img&&M[h.textContent.trim()]){var pic=img.closest('picture');if(pic)pic.querySelectorAll('source').forEach(function(s){s.remove()});img.removeAttribute('srcset');img.src=M[h.textContent.trim()];img.alt=h.textContent.trim()+' service by Saharaa'}})})();</script>
+
+<script>(function(){document.querySelectorAll('.grid-2 .card,#page-home .grid-3 .card').forEach(function(c){var h=c.querySelector('h3'),img=c.querySelector('img');if(h&&img&&h.textContent.trim()==='Husband & Wife'){var pic=img.closest('picture');if(pic)pic.querySelectorAll('source').forEach(function(s){s.remove()});img.removeAttribute('srcset');img.src='images/08_husband_and_wife.jpg';img.alt='Husband & Wife service by Saharaa'}})})();</script>
