@@ -1314,7 +1314,7 @@
     function navigateTo(pageKey, skipHash) {
       showSection('page-' + pageKey, pageKey);
       if (!skipHash) {
-        history.pushState(null, '', '#' + pageKey);
+        history.pushState(null, '', '#' + pageKey); window.dispatchEvent(new HashChangeEvent('hashchange'));
       }
     }
 
@@ -1372,7 +1372,7 @@
 
       showSection('page-service-detail', 'services');
       if (!skipHash) {
-        history.pushState(null, '', '#service/' + key);
+        history.pushState(null, '', '#service/' + key); window.dispatchEvent(new HashChangeEvent('hashchange'));
       }
     }
 
@@ -1430,7 +1430,7 @@
         const hashPath = sectorName
           ? ('#area/' + cityKey + '/' + encodeURIComponent(sectorName))
           : ('#area/' + cityKey);
-        history.pushState(null, '', hashPath);
+        history.pushState(null, '', hashPath); window.dispatchEvent(new HashChangeEvent('hashchange'));
       }
     }
 
